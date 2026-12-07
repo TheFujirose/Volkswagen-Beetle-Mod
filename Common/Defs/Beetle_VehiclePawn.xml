@@ -1,22 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Defs>
-    <Vehicles.VehicleDef ParentName="RT_BaseVehicle">
+    <Vehicles.VehicleDef ParentName="BaseVehiclePawn">
         <defName>RimBeetle</defName>
         <label>Beetle</label>
-        <description>A road vehicle suited for flat, terrain that operates well in various conditions due a modern redesign.
-            It's relatively fast, but with poor cargo capacity due to the small trunk. Due to it's smaller frame 
-            it's a cheaper reliable alterative.</description>
+        <description>A small road vehicle. A modern redesign lets it handle flat terrain well in a variety of conditions. It's relatively fast, but the small trunk limits its cargo capacity. Its smaller frame makes it a cheap and reliable alternative to larger vehicles.</description>
         <buildDef>RimBeetle_Blueprint</buildDef>
+        <techLevel>Industrial</techLevel>
+        <vehicleType>Land</vehicleType>
         <graphicData>
             <texPath>Vehicles/Beetle/Beetle</texPath>
-            <drawSize>(3,4)</drawSize>
+            <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+            <shaderType>CutoutComplexPattern</shaderType>
+            <drawSize>(2.4,4)</drawSize>
+            <color>(155, 155, 155)</color>
+            <colorTwo>(65, 75, 80)</colorTwo>
+            <colorThree>(45, 50, 45)</colorThree>
         </graphicData>
-        <size>(3,3)</size>
+        <size>(2,3)</size>
         <fillPercent>1</fillPercent>
         <vehicleCategory>Transport</vehicleCategory>
         <statBases>
             <ArmorRating_Blunt>0.28</ArmorRating_Blunt>
             <ArmorRating_Sharp>0.50</ArmorRating_Sharp>
+            <ArmorRating_Heat>0.8</ArmorRating_Heat>
             <Flammability>0</Flammability>
             <MarketValue>2000</MarketValue>
         </statBases>
@@ -30,16 +36,18 @@
             <baseBodySize>3.5</baseBodySize>
         </race>
         <properties>
-        	<worldSpeedMultiplier>1.0</worldSpeedMultiplier>
+            <empStuns>false</empStuns>
+            <visibilityWeight>3.5</visibilityWeight>
+            <worldSpeedMultiplier>1.0</worldSpeedMultiplier>
             <winterSpeedMultiplier>0.75</winterSpeedMultiplier>
             <customHillinessCosts>
-				<SmallHills>0.2</SmallHills>
-				<LargeHills>0.8</LargeHills>
-				<Mountainous>1.5</Mountainous>
-			</customHillinessCosts>
-			<vehicleJobLimitations>
-				<li>(RepairVehicle, 4)</li>
-			</vehicleJobLimitations>
+                <SmallHills>0.2</SmallHills>
+                <LargeHills>0.8</LargeHills>
+                <Mountainous>1.5</Mountainous>
+            </customHillinessCosts>
+            <vehicleJobLimitations>
+                <li>(RepairVehicle, 4)</li>
+            </vehicleJobLimitations>
             <roles>
                 <li>
                     <key>driver</key>

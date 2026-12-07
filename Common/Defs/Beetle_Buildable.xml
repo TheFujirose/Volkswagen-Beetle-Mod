@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+    <Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+        <defName>RimBeetle_Blueprint</defName>
+        <label>Beetle</label>
+        <description>A blueprint for the Beetle, a small road vehicle. A modern redesign lets it handle flat terrain well in a variety of conditions. It's relatively fast, but the small trunk limits its cargo capacity. Its smaller frame makes it a cheap and reliable alternative to larger vehicles.</description>
+        <graphicData>
+            <texPath>Vehicles/Beetle/Beetle</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(2.4,4)</drawSize>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>500</MaxHitPoints>
+            <WorkToBuild>8000</WorkToBuild>
+            <Flammability>0.05</Flammability>
+        </statBases>
+        <size>(2,3)</size>
+        <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+        <researchPrerequisites>
+            <li>Machining</li>
+        </researchPrerequisites>
+        <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+        <!-- Vanilla-only cost. With RimThunder - Core active, Mods/RimThunder/Patches swaps this for RimThunder vehicle parts. -->
+        <costList>
+            <Steel>200</Steel>
+            <ComponentIndustrial>8</ComponentIndustrial>
+            <Chemfuel>40</Chemfuel>
+        </costList>
+        <thingToSpawn>RimBeetle</thingToSpawn>
+    </Vehicles.VehicleBuildDef>
+</Defs>

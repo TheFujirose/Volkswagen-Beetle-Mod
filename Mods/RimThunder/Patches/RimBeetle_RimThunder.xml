@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Optional RimThunder - Core integration.
+    LoadFolders.xml only loads this folder when RimThunder.Core is active.
+    It moves the Beetle onto RimThunder's base defs (engine sounds, research, styling)
+    and replaces the vanilla cost with RimThunder vehicle parts.
+-->
+<Patch>
+    <Operation Class="PatchOperationAttributeSet">
+        <xpath>Defs/Vehicles.VehicleDef[defName="RimBeetle"]</xpath>
+        <attribute>ParentName</attribute>
+        <value>RT_BaseVehicle</value>
+    </Operation>
+
+    <Operation Class="PatchOperationAttributeSet">
+        <xpath>Defs/Vehicles.VehicleBuildDef[defName="RimBeetle_Blueprint"]</xpath>
+        <attribute>ParentName</attribute>
+        <value>RT_BaseVehicleBuild</value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/Vehicles.VehicleBuildDef[defName="RimBeetle_Blueprint"]/costList</xpath>
+        <value>
+            <costList>
+                <EngineMedium>1</EngineMedium>
+                <ComponentFuelTank>1</ComponentFuelTank>
+                <ComponentTransmission>1</ComponentTransmission>
+                <ComponentWheelRoad>4</ComponentWheelRoad>
+                <ComponentIndustrial>5</ComponentIndustrial>
+                <Steel>140</Steel>
+            </costList>
+        </value>
+    </Operation>
+</Patch>

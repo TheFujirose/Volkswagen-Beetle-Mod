@@ -2,25 +2,24 @@
 <ModMetaData>
     <name>Rim Beetle</name>
     <author>Fujirose</author>
-    <url/>
-    <supportedVersions>
-        <li>1.5</li>
-        <li>1.6</li>
-    </supportedVersions>
     <packageId>fujirose.rimbeetle</packageId>
-    <description>Adds a beetle to rimworld</description>
+    <modVersion>2.0.0</modVersion>
+    <url>https://github.com/TheFujirose/Volkswagen-Beetle-Mod</url>
+    <supportedVersions>
+        <li>1.6</li>
+        <li>1.7</li>
+    </supportedVersions>
+    <description>Adds the Beetle, a small, cheap and nimble road car inspired by the 1970 and 2019 Volkswagen Beetle.
+
+Seats a driver and three passengers, runs on chemfuel, and has a small trunk. Build it after researching Machining.
+
+Requires only Vehicle Framework. If RimThunder - Core is active, the Beetle automatically uses RimThunder's engine sounds and is built from RimThunder vehicle parts instead of plain steel and components.</description>
     <modDependencies>
         <li>
             <packageId>SmashPhil.VehicleFramework</packageId>
             <displayName>Vehicle Framework</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/3014915404</steamWorkshopUrl>
             <downloadUrl>https://github.com/SmashPhil/Vehicles/releases/latest</downloadUrl>
-            <steamWorkshopUrl/>
-        </li>
-        <li>
-            <packageId>RimThunder.Core</packageId>
-            <displayName>RimThunder - Core</displayName>
-            <downloadUrl>https://github.com/AobaKuma/RimThunder-Core</downloadUrl>
-            <steamWorkshopUrl/>
         </li>
     </modDependencies>
     <loadAfter>
